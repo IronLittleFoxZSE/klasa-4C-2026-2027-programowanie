@@ -145,6 +145,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Zadania", "Zadania", "{2214
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FaultReportMauiApp", "FaultReportMauiApp\FaultReportMauiApp.csproj", "{C135C8A6-8BED-4460-AF1D-CCA798A56A80}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertersPracticeMauiApp", "ConvertersPracticeMauiApp\ConvertersPracticeMauiApp.csproj", "{CA86A5EE-94C4-4182-B73E-50155334BE04}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -726,6 +728,18 @@ Global
 		{C135C8A6-8BED-4460-AF1D-CCA798A56A80}.Release|x64.Build.0 = Release|Any CPU
 		{C135C8A6-8BED-4460-AF1D-CCA798A56A80}.Release|x86.ActiveCfg = Release|Any CPU
 		{C135C8A6-8BED-4460-AF1D-CCA798A56A80}.Release|x86.Build.0 = Release|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Debug|x64.Build.0 = Debug|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Debug|x86.Build.0 = Debug|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Release|x64.ActiveCfg = Release|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Release|x64.Build.0 = Release|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Release|x86.ActiveCfg = Release|Any CPU
+		{CA86A5EE-94C4-4182-B73E-50155334BE04}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -800,6 +814,7 @@ Global
 		{0596EFFA-D2C6-449D-9951-EC4D3D10718A} = {8F892B13-03D6-4D70-8077-F831BEDE9D2A}
 		{22149DEF-D025-4A72-8C5B-059D74FC7ABB} = {8F892B13-03D6-4D70-8077-F831BEDE9D2A}
 		{C135C8A6-8BED-4460-AF1D-CCA798A56A80} = {22149DEF-D025-4A72-8C5B-059D74FC7ABB}
+		{CA86A5EE-94C4-4182-B73E-50155334BE04} = {22149DEF-D025-4A72-8C5B-059D74FC7ABB}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {0CF49382-092A-4027-8546-0283784F7F1B}
