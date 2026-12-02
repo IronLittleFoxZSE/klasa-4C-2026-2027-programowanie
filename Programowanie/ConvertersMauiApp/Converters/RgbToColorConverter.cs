@@ -28,6 +28,9 @@ namespace ConvertersMauiApp.Converters
 
         public object[] ConvertBack(object value, Type[] targetTypes, object parameter, CultureInfo culture)
         {
+            if (value == null)
+                return [Binding.DoNothing, Binding.DoNothing, Binding.DoNothing];
+
             Color color = (Color)value;
             object[] objects = new object[3];
 
